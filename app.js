@@ -72,9 +72,9 @@ addBtn.addEventListener("click", ()=>{
         updateFilterOptions();
         renderDeck();
 
-        q.value = "";
-        a.value = "";
-        c.value = "";
+        document.getElementById("question-input").value = "";
+        document.getElementById("answer-input").value = "";
+        document.getElementById("category-input").value = "";
     }
 })
 
